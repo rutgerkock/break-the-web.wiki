@@ -15,6 +15,8 @@ Ik heb een performance test gedaan op [Autoscout24](https://www.autoscout24.nl/)
 ![image](https://github.com/rutgerkock/break-the-web/assets/114153177/85e8c056-4516-4a50-bacd-102b47a90c7b)
 
 ## Conclusies
+Het laden van de JS duurt veruit het langst en is op zowel mobiel als desktop een groot verbeterpunt, onlangs dat de performance op desktop erg goed is. Op mobiel is ook de banner-afbeelding een groot probleem, het inladen van de afbeelding kost 2.6/4.3 secondes.
 
+Ook is het DOM-bestand erg groot op telefoon wat impact heeft op de snelheid, en is er wat ongebrukte JS die opgeschoont kan worden.
 
 # Javascript
