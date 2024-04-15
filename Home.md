@@ -6,10 +6,12 @@ Ik heb een performance test gedaan op [Autoscout24](https://www.autoscout24.nl/)
 
 
 ## Pagespeed desktop
-<img width="957" alt="Screenshot 2024-04-15 at 11 42 42" src="https://github.com/rutgerkock/break-the-web/assets/114153177/4c7a8d7b-c947-4a91-9586-964505d775ed">
+<img width="949" alt="Screenshot 2024-04-15 at 11 43 24" src="https://github.com/rutgerkock/break-the-web/assets/114153177/d8d2823e-1f49-4079-98ad-8a5982f447ea">
+
 
 ## Lightouse mobiel
 <img width="598" alt="Screenshot 2024-04-15 at 11 45 19" src="https://github.com/rutgerkock/break-the-web/assets/114153177/26f6c232-2d79-49b2-99dc-da1972fd2337">
+
 
 ## Lightouse desktop
 ![image](https://github.com/rutgerkock/break-the-web/assets/114153177/85e8c056-4516-4a50-bacd-102b47a90c7b)
