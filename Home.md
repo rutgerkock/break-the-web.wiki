@@ -30,6 +30,16 @@ De website werkt zonder Javascript voor geen meter, hier een lijstje van de ding
 * Favorieten lijst
 * Sorteren
 * Opslaan
+* Zoekknop
 
 ![image](https://github.com/rutgerkock/break-the-web/assets/114153177/4761f0f6-014b-4f5c-a7b6-50ec2a9eb723)
 ![image](https://github.com/rutgerkock/break-the-web/assets/114153177/71a100fe-ae4f-4fb0-8915-0b55b714a4b7)
+
+
+# Afbeeldingen
+Zoals zichtbaar bij de screenshots hierboven kunnen worden afbeeldingen zoals reclames gewoon genegeerd, die voegen ook niks toe aan de ervaring en is denk ik een prima oplossing.
+
+Als afbeeldingen niet ingeladen kunnen worden, zoals hieronder, wordt het gewoon de achtergrond kleur totdat het ingeladen kan worden, of op de detaipagina, wordt het zwart. Dit is geen goede oplossing omdat het onduidelijk is of er een afbeelding komt, of dat er iets gebeurt. Er is onvoldoende feedback om duidelijk te maken of er uberhaupt iets komt.
+
+![image](https://github.com/rutgerkock/break-the-web/assets/114153177/59f80d93-7d42-4e1f-bfc0-a6dbf2e2882d)
+
