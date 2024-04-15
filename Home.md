@@ -22,3 +22,14 @@ Het laden van de JS duurt veruit het langst en is op zowel mobiel als desktop ee
 Ook is het DOM-bestand erg groot op telefoon wat impact heeft op de snelheid, en is er wat ongebrukte JS die opgeschoont kan worden.
 
 # Javascript
+De website werkt zonder Javascript voor geen meter, hier een lijstje van de dingen die niet werkte:
+* Filtermenu
+* Navigatiemenu
+* Navigatie-dropdowns
+* Reclames
+* Favorieten lijst
+* Sorteren
+* Opslaan
+
+![image](https://github.com/rutgerkock/break-the-web/assets/114153177/4761f0f6-014b-4f5c-a7b6-50ec2a9eb723)
+![image](https://github.com/rutgerkock/break-the-web/assets/114153177/71a100fe-ae4f-4fb0-8915-0b55b714a4b7)
