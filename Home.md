@@ -37,9 +37,10 @@ De website werkt zonder Javascript voor geen meter, hier een lijstje van de ding
 
 
 # Afbeeldingen
-Zoals zichtbaar bij de screenshots hierboven kunnen worden afbeeldingen zoals reclames gewoon genegeerd, die voegen ook niks toe aan de ervaring en is denk ik een prima oplossing.
+Zoals zichtbaar bij de screenshots hierboven kunnen worden afbeeldingen zoals reclames gewoon genegeerd, die voegen ook niks toe aan de ervaring en is denk ik een prima oplossing. De afbeeldingen hebben wel alt-teksten die goed beschrijvend zijn.
 
 Als afbeeldingen niet ingeladen kunnen worden, zoals hieronder, wordt het gewoon de achtergrond kleur totdat het ingeladen kan worden, of op de detaipagina, wordt het zwart. Dit is geen goede oplossing omdat het onduidelijk is of er een afbeelding komt, of dat er iets gebeurt. Er is onvoldoende feedback om duidelijk te maken of er uberhaupt iets komt.
+
 
 ![image](https://github.com/rutgerkock/break-the-web/assets/114153177/59f80d93-7d42-4e1f-bfc0-a6dbf2e2882d)
 
