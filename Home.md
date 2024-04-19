@@ -31,6 +31,7 @@ De website werkt zonder Javascript voor geen meter, hier een lijstje van de ding
 * Sorteren
 * Opslaan
 * Zoekknop
+* Verzekering linkjes
 
 ![image](https://github.com/rutgerkock/break-the-web/assets/114153177/4761f0f6-014b-4f5c-a7b6-50ec2a9eb723)
 ![image](https://github.com/rutgerkock/break-the-web/assets/114153177/71a100fe-ae4f-4fb0-8915-0b55b714a4b7)
